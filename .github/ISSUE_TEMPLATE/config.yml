@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Xem Kanban Board
+    url: https://github.com/OWNER/tms-requirements/projects
+    about: Theo dõi trạng thái các yêu cầu trên Project Board.
+  - name: Xem Traceability Matrix
+    url: https://github.com/OWNER/tms-requirements/blob/main/docs/TRACEABILITY.md
+    about: Xem ma trận NEED-FEAT-UC-SUPL.
+  - name: Câu hỏi về quy trình RE
+    url: https://github.com/OWNER/tms-requirements/discussions
+    about: Đặt câu hỏi về quy trình quản lý yêu cầu.

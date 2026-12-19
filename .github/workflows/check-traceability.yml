@@ -1,0 +1,22 @@
+name: Check Traceability
+
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  issues: read
+
+jobs:
+  check-uc-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check UC issues for FEAT references
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "=== UC issues without a FEAT reference ==="
+          gh issue list --state all --label "use-case" --json number,title,body             --jq '.[] | select((.body | test("FEAT ID:.*(#?[0-9]+|FEAT-[0-9]+)"; "i")) | not) | "UC #\(.number): \(.title)"'
+          echo "=== UC issues without a parent issue reference (#number) ==="
+          gh issue list --state all --label "use-case" --json number,title,body             --jq '.[] | select((.body | test("FEAT issue:.*#[0-9]+"; "i")) | not) | "UC #\(.number): \(.title)"'

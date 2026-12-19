@@ -1,0 +1,15 @@
+HUONG DAN NHANH
+1. Cai Git va GitHub CLI (gh).
+2. Mo thu muc tms-requirements trong Visual Studio Code.
+3. Terminal > New Terminal:
+   gh auth login
+   gh repo set-default TEN_TAI_KHOAN/tms-requirements
+   .\scripts\bootstrap-github.ps1
+4. Day code:
+   git init
+   git add .
+   git commit -m "Initial TMS requirements management setup"
+   git branch -M main
+   git remote add origin https://github.com/TEN_TAI_KHOAN/tms-requirements.git
+   git push -u origin main
+Luu y: thay TEN_TAI_KHOAN bang username GitHub cua ban.

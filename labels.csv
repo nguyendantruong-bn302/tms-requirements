@@ -1,0 +1,22 @@
+﻿name,color,description
+feature,0E8A16,FEAT — Tính năng sản phẩm
+use-case,1D76DB,UC — Ca sử dụng
+non-functional,F9D0C4,SUPL — Yêu cầu phi chức năng
+bug,D73A4A,Báo cáo lỗi
+change-request,B60205,Yêu cầu thay đổi
+NEED-01,0B2E59,Tự động hóa đăng ký môn
+NEED-02,0B2E59,Minh bạch thông tin đào tạo
+NEED-03,0B2E59,Cảnh báo học vụ sớm
+P0-Critical,B60205,"Must-have, blocker"
+P1-High,D93F0B,Must-have
+P2-Medium,FBCA04,Should-have
+P3-Low,0E8A16,Could-have
+needs-analysis,5319E7,Cần BA phân tích
+ready-for-dev,006B75,Sẵn sàng phát triển
+in-progress,FBCA04,Đang thực hiện
+blocked,D73A4A,Bị chặn dependency
+FURPS-F,BFDADC,Functionality
+FURPS-U,BFDADC,Usability
+FURPS-R,BFDADC,Reliability
+FURPS-P,BFDADC,Performance
+FURPS-S,BFDADC,Supportability
